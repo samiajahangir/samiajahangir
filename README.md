@@ -1,6 +1,6 @@
 # Hi, I'm Samia Jahangir
 
-I'm an economics student with a background in business studies.
+I'm an undergrad economics student with a background in business studies.
 
 ## What I'm working on
 - Learning research and data analysis
